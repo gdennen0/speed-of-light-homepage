@@ -25,3 +25,17 @@ Before an approved production cutover, remove the staging robots meta tag from `
 Check desktop and mobile layout, keyboard focus, the homepage, favicon, stylesheet, and missing-page handling. Confirm portal, support, and password-reset links still point to `https://members.speedoflight.dev/`, `/support`, and `/forgot`. Do not create accounts, send password resets, or modify member services as part of this static deployment.
 
 To preview locally, run `python3 -m http.server 8765 --bind 127.0.0.1 --directory public` from this folder, then open `http://127.0.0.1:8765/`.
+
+## Verified deployment — December 4, 2026
+
+- Temporary homepage: https://speed-of-light-homepage.onrender.com/
+- Source: https://github.com/gdennen0/speed-of-light-homepage
+- Render service: https://dashboard.render.com/static/srv-dc9fidivcj2c739ps9g0
+- Workspace: My Workspace; project: Speed Of Light Labs.
+- The public Git repository was connected without expanding private-repository permissions.
+- Render redirect rules: `/bugs` and `/contact` each return 301 to `https://members.speedoflight.dev/support`. These rules live in the Render dashboard.
+- No custom domains were added and no DNS records were changed.
+- Desktop and 390px mobile rendering, TLS, deployed file equality, real 404 status, and support redirects were verified.
+- Authentication and downloads remain owned by the unchanged member portal; authenticated transactions were not exercised.
+
+For updates, edit `public/`, review locally, commit and push `main`, then verify the new deployment in Render. The public-repository creation flow warned that automatic deploys require a Blueprint, although the resulting settings display On Commit. Until that integration behavior is verified, use Render's Manual Deploy > Deploy latest commit and verify the served files.
