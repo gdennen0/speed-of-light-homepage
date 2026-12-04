@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #fff;
+  color: #111;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+a { color: #111; text-decoration: underline; text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
+p { margin: 0; }
+.page-shell { max-width: 900px; margin: 0 auto; padding: 0 36px; }
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid #ddd;
+  padding: 28px 0;
+}
+.brand { font-size: 26px; font-weight: 700; text-decoration: none; }
+.navigation { display: flex; flex-wrap: wrap; gap: 28px; }
+main { min-height: 72vh; padding: 60px 0 80px; }
+.eyebrow { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+h1 { margin: 14px 0 22px; font-size: 48px; font-weight: 500; letter-spacing: -1px; line-height: 1.1; }
+h2 { margin: 0 0 12px; font-size: 25px; font-weight: 500; line-height: 1.3; }
+.introduction { max-width: 640px; margin-bottom: 36px; color: #555; font-size: 18px; line-height: 1.5; }
+.member-card { margin-bottom: 48px; border: 1px solid #ddd; padding: 32px; }
+.actions { display: flex; flex-wrap: wrap; gap: 16px; margin: 24px 0 20px; }
+.primary-link { display: inline-block; background: #111; color: #fff; padding: 14px 24px; font-weight: 700; text-decoration: none; }
+.primary-link:hover { background: #333; }
+.muted { color: #555; }
+.site-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; padding: 24px 0; border-top: 1px solid #ddd; color: #555; font-size: 14px; }
+.skip-link { position: absolute; top: 8px; left: 8px; z-index: 1; padding: 8px 12px; background: #fff; transform: translateY(-160%); }
+.skip-link:focus { transform: translateY(0); }
+@media (max-width: 767px) {
+  .page-shell { padding: 0 20px; }
+  .site-header { flex-direction: column; align-items: flex-start; }
+  h1 { font-size: 44px; letter-spacing: -2px; }
+}
+@media (max-width: 479px) {
+  .navigation { gap: 16px; }
+  .member-card { padding: 22px; }
+  .primary-link { max-width: 100%; }
+}
